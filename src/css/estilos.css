@@ -7,53 +7,88 @@ html {
     font-size: 20px;
 }
 
+body {
+    min-height: 100vh;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
 .comeco {
     display: flex;
-    justify-content: flex-start; /* Alinha à esquerda */
-    padding: 2% 5% 0% 5%; /* Espaçamento interno */
+    justify-content: flex-start;
+    padding: 2% 5% 0;
+}
+
+.meio {
+    flex: 1;
+    display: flex;
+    align-items: center;
 }
 
 .container {
     display: flex;
-    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
     padding: 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.imagem {
+    width: 100%;
+    max-width: 640px;
+    height: auto;
 }
 
 .texto {
-    margin-left: 10%; /* Espaço entre imagem e texto */
-    width: 700px;
-}
-
-a {
-    background-color: white;
-    text-decoration: none;
-    color: hsl(257, 40%, 49%);
-    padding: 20px 70px;
-    border-radius: 25px;
-    transition: background-color 0.4s; /* Para uma transição suave */
-}
-
-a:hover {
-    background-color: hsl(300, 69%, 71%);
-    color: white;
+    max-width: 520px;
 }
 
 .item {
-    margin: 50px 30px;
+    margin: 24px 0;
+}
+
+.texto h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.4rem;
+    line-height: 1.2;
+}
+
+.texto p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.cta {
+    display: inline-block;
+    background-color: white;
+    text-decoration: none;
+    color: hsl(257, 40%, 49%);
+    padding: 16px 64px;
+    border-radius: 999px;
+    transition: background-color 0.4s, color 0.4s;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.18);
+}
+
+.cta:hover {
+    background-color: hsl(300, 69%, 71%);
+    color: white;
 }
 
 .final {
     display: flex;
     justify-content: flex-end;
     align-items: center;
+    gap: 18px;
     height: 60px;
-    margin-right: 10%;
+    padding: 0 10% 24px;
 }
 
 .final div {
-    font-size: 40px; /* Aumenta o tamanho dos ícones */
-    margin: 20px;
-    transition: color 0.4s; /* Para uma transição suave */
+    font-size: 32px;
+    transition: color 0.4s;
 }
 
 .final div:hover {
